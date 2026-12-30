@@ -9,12 +9,12 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 
 #[Fillable( ['nome','descricao'] )]
 
-class Category extends Model
+class Categoria extends Model
 {
     
-public function produtos():Hasmany {
+    public function produtos():Hasmany {
 
-    return $this->hasMany(Produto::class,'categoria_id');
-}
+        return $this->hasMany(Produto::class,'categoria_id');
+    }
 
 }

@@ -20,9 +20,9 @@ return new class extends Migration
             $table->decimal('preco',10,2);
             $table->integer('stock')->default(0);
             $table->string('img')->nullable();
-            $table->boolena('status')->default(true);
+            $table->boolean('status')->default(true);
             $table->timestamps();
-            
+
         });
     }
 
