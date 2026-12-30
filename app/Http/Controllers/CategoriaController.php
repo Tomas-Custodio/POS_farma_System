@@ -6,8 +6,8 @@ use App\Models\Categoria;
 use App\Models\Produto;
 use Illuminate\Http\Request;
 
-class CategoryController extends Controller {
-    
+class CategoriaController extends Controller {
+
     public function index() {
 
         $categorias = Categoria::orderBy('nome')->get();
