@@ -26,7 +26,13 @@ class Lote extends Model {
 
     // Um lote pertence a um produto (rótulo)
     public function produto() {
-        
+
         return $this->belongsTo(Produto::class);
     }
+
+    public function orderItems() {
+
+        return $this->hasMany(OrderItem::class);
+    }
+
 }
