@@ -15,7 +15,7 @@ return new class extends Migration
 
             $table->id();
             
-            $table->foreignId('user_id')->constrained('users'); // Operador de caixa
+            $table->foreignId('user_id')->constrained('users')->nullOnDelete(); // Operador de caixa
             $table->decimal('subtotal', 10, 2)->default(0);
             $table->decimal('desconto', 10, 2)->default(0);
             $table->decimal('total', 10, 2)->default(0);

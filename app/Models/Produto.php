@@ -17,8 +17,7 @@ use Illuminate\Database\Eloquent\Attributes\Fillable;
     'status',
 ])]
 
-class Produto extends Model
-{
+class Produto extends Model {
 
     protected function casts(): array {
 
@@ -32,5 +31,6 @@ class Produto extends Model
     function categoria():BelongsTo {
 
         return $this->belongsTo(Categoria::class,'categoria_id');
+        
     }
 }

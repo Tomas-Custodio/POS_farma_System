@@ -8,6 +8,14 @@ use Illuminate\Http\Request;
 
 class CategoriaController extends Controller {
 
+    public function produto_categoria(){
+
+        $produtos_categoria = Categoria::with('produtos')->whereHas('produtos')->orderBy('nome')->get();
+
+        return response()->json(['produto_categoria' => $produtos_categoria],200);
+
+    }
+
     public function index() {
 
         $categorias = Categoria::orderBy('nome')->get();
